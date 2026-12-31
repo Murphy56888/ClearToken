@@ -1,0 +1,16 @@
+src/test/
+src/dist/
+*.db
+*.db-*
+*.sqlite*
+*.jsonl
+.env*
+*.pdb
+*.log
+*.user
+.vs/
+Thumbs.db
+Desktop.ini
+qa/
+*.zip
+/ClearToken-*.png

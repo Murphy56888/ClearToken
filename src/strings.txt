@@ -1,0 +1,106 @@
+# zh-CN|en-US|zh-TW|ja-JP|ko-KR|es-ES|fr-FR|de-DE|pt-BR
+今日估算|Est. today|今日估算|本日の概算|오늘 예상액|Est. hoy|Est. du jour|Heute ca.|Est. hoje
+5h 快照|5h¹|5h 快照|5h¹|5시간¹|5 h¹|5 h¹|5 Std.¹|5 h¹
+5 小时|5 hours|5 小時|5 時間|5시간|5 horas|5 h|5 Std.|5 horas
+周快照|Week¹|週快照|週間¹|주간¹|Semana¹|Sem.¹|Woche¹|Semana¹
+每周|Week|每週|週間|주간|Semana|Sem.|Woche|Semana
+取消固定展开|Unpin panel|取消固定展開|固定を解除|고정 해제|Soltar panel|Détacher|Lösen|Desafixar painel
+固定展开|Keep open|固定展開|開いたままにする|펼친 상태 유지|Mantener abierto|Garder ouvert|Offen halten|Manter aberto
+设置与退出|Settings and exit|設定與結束|設定と終了|설정 및 종료|Ajustes y salir|Réglages et sortie|Einstellungen und Beenden|Ajustes e saída
+今日费用估算|Estimated cost today|今日費用估算|本日の推定費用|오늘 예상 비용|Coste estimado de hoy|Coût estimé du jour|Kosten heute (geschätzt)|Custo estimado hoje
+本月累计|This month|本月累計|今月の合計|이번 달 합계|Este mes|Ce mois-ci|Dieser Monat|Este mês
+请求次数|Requests|請求次數|リクエスト|요청 수|Peticiones|Requêtes|Anfragen|Requisições
+今日请求总数|Requests today|今日請求總數|本日のリクエスト数|오늘 요청 수|Peticiones de hoy|Requêtes du jour|Anfragen heute|Requisições de hoje
+缓存命中率|Cache hit rate|快取命中率|ヒット率|캐시 적중률|Aciertos caché|Cache utilisé|Trefferquote|Acertos cache
+读取缓存占已知输入的比例，排除缺少缓存拆分的请求|Share of input served from cache, excluding requests without a cache breakdown|快取讀取佔已知輸入的比例，排除缺少快取明細的請求|キャッシュの内訳がある入力のうち、再利用された割合|캐시 내역이 있는 입력 중 캐시로 처리된 비율|Porcentaje de entrada en caché entre solicitudes con desglose|Part des entrées lues en cache pour les requêtes détaillées|Anteil der Eingabe aus dem Cache bei Anfragen mit Cache-Daten|Fração da entrada em cache nas requisições com detalhamento
+GPT 剩余额度|GPT quota left|GPT 剩餘額度|GPT の残り枠|GPT 남은 한도|Cuota GPT restante|Quota GPT restant|GPT-Restkontingent|Cota GPT restante
+已关闭|Off|已關閉|オフ|꺼짐|Desactivado|Désactivé|Aus|Desligado
+已开启|On|已開啟|オン|켜짐|Activado|Activé|Ein|Ligado
+查询中…|Checking…|查詢中…|確認中…|조회 중…|Consultando…|Vérification…|Abfrage…|Consultando…
+未连接|Offline|未連線|未接続|연결 안 됨|Sin conexión|Hors ligne|Offline|Sem conexão
+本地快照|Snapshot|本機快照|保存値|저장된 값|Captura|Instantané|Lokal|Registro
+日志快照可能延迟，账号以产生日志的客户端为准|Snapshot from the account that wrote the log. It may be delayed.|快照可能延遲，以寫入記錄的帳號為準|ログ作成時のアカウントの値です。遅延の可能性があります。|로그를 기록한 계정의 값이며 지연될 수 있습니다.|Datos de la cuenta que creó el registro. Puede haber retraso.|Données du compte à l’origine du journal, avec un délai possible.|Wert des protokollierenden Kontos. Verzögerung möglich.|Dados da conta que gerou o registro. Pode haver atraso.
+右键可开启 Codex 额度查询|Right-click to enable Codex quota checks|按右鍵啟用 Codex 額度查詢|右クリックで Codex の枠を確認できます|우클릭으로 Codex 한도 조회를 켜세요|Clic derecho para activar la consulta de Codex|Clic droit pour activer le suivi du quota Codex|Codex-Abfrage per Rechtsklick aktivieren|Clique direito para ativar a consulta do Codex
+正在通过本机 Codex 获取额度…|Checking quota via local Codex…|正在透過本機 Codex 取得額度…|ローカルの Codex で確認中…|로컬 Codex로 한도 조회 중…|Consultando la cuota con Codex local…|Lecture du quota via Codex local…|Lokale Codex-Abfrage läuft…|Consultando a cota pelo Codex local…
+等待 Codex 返回额度|Waiting for Codex…|等待 Codex 回傳額度|Codex の応答待ち|Codex 응답 대기 중|Esperando a Codex…|En attente de Codex…|Warten auf Codex…|Aguardando o Codex…
+订阅额度与调用费用分开统计|Subscription limits and estimated costs are separate.|訂閱額度與呼叫費用分開統計|サブスクリプションの枠と推定費用は別に集計します|구독 한도와 예상 비용은 별도로 집계됩니다|La cuota y el coste estimado se calculan por separado.|Le quota et les coûts estimés sont distincts.|Abo-Limit und Kostenschätzung sind getrennt.|Cota da assinatura e custo estimado são distintos.
+正在读取用量…|Reading usage…|正在讀取用量…|使用量を取得中…|사용량 읽는 중…|Leyendo el uso…|Lecture en cours…|Verbrauch wird geladen…|Lendo o uso…
+未找到本地用量日志|No local usage logs|找不到本機用量記錄|ローカル記録なし|로컬 사용 기록 없음|Sin registros locales|Aucun journal local|Keine lokalen Protokolle|Sem registros locais
+部分异常|Check logs|部分異常|要確認|확인 필요|Revisar|À vérifier|Prüfen|Verificar
+* 部分未计价|* Partial cost|* 部分未計價|* 一部未計算|* 일부 제외|* Coste parcial|* Coût partiel|* Teilbetrag|* Custo parcial
+本地读取|Local|本機讀取|ローカル|로컬|Local|Local|Lokal|Local
+立即刷新|Refresh now|立即重新整理|今すぐ更新|새로 고침|Actualizar ahora|Actualiser|Jetzt aktualisieren|Atualizar agora
+近 7 天费用|7-day cost|近 7 天費用|直近 7 日の費用|최근 7일 비용|Coste de 7 días|Coût sur 7 jours|Kosten für 7 Tage|Custo de 7 dias
+合计|Total|合計|合計|합계|Total|Total|Summe|Total
+今天|Today|今天|今日|오늘|Hoy|Auj.|Heute|Hoje
+明天|Tomorrow|明天|明日|내일|Mañana|Demain|Morgen|Amanhã
+重置|Resets|重設|リセット|재설정|Reinicio|Réinit.|Reset|Reinicia
+今日|Today|今日|今日|오늘|Hoy|Auj.|Heute|Hoje
+费用|Cost|費用|費用|비용|Coste|Coût|Kosten|Custo
+按 Token 排序|Sort by tokens|按 Token 排序|トークン順|토큰순|Ordenar por tokens|Trier par tokens|Nach Tokens sortieren|Ordenar por tokens
+按估算费用排序|Sort by estimated cost|按估算費用排序|推定費用順|예상 비용순|Ordenar por coste|Trier par coût estimé|Nach Kosten sortieren|Ordenar por custo
+模型|Model|模型|モデル|모델|Modelo|Modèle|Modell|Modelo
+应用|App|應用程式|アプリ|앱|App|Appli|App|App
+会话|Session|工作階段|セッション|세션|Sesión|Session|Sitzung|Sessão
+按模型|Group by model|依模型|モデル別|모델별|Por modelo|Par modèle|Nach Modell|Por modelo
+按应用|Group by app|依應用程式|アプリ別|앱별|Por aplicación|Par application|Nach App|Por app
+按本地会话，时间为今日首次调用|Local sessions, labeled by the first request today|依本機工作階段，顯示今日首次請求時間|ローカルセッション別。本日最初のリクエスト時刻|로컬 세션별 오늘 첫 요청 시간|Sesiones locales con hora de la primera petición de hoy|Sessions locales et heure de la première requête du jour|Lokale Sitzungen mit Uhrzeit der ersten Anfrage heute|Sessões locais com a hora da primeira requisição de hoje
+正在读取本地用量…|Reading local usage…|正在讀取本機用量…|使用量を取得中…|로컬 사용량 읽는 중…|Leyendo registros locales…|Lecture des données locales…|Lokale Daten werden geladen…|Lendo registros locais…
+尚未发现可用的本地会话日志|No local session logs found|尚未找到本機工作階段記錄|ローカルセッションの記録がありません|로컬 세션 기록을 찾을 수 없습니다|No se encontraron sesiones locales|Aucun journal de session local|Keine lokalen Sitzungsprotokolle gefunden|Nenhum registro de sessão local
+今天还没有调用记录|No requests recorded today|今天還沒有請求記錄|本日のリクエストはありません|오늘 요청 기록이 없습니다|Hoy no se han registrado peticiones|Aucune requête enregistrée aujourd’hui|Heute noch keine Anfragen|Nenhuma requisição registrada hoje
+未计价|Unpriced|未計價|未計算|미산정|Sin precio|Sans tarif|Kein Preis|Sem preço
+未知模型|Unknown model|未知模型|不明なモデル|알 수 없는 모델|Modelo desconocido|Modèle inconnu|Unbekanntes Modell|Modelo desconhecido
+语言|Language|語言|言語|언어|Idioma|Langue|Sprache|Idioma
+跟随系统|System default|跟隨系統|システム設定|시스템 기본값|Del sistema|Système|Systemsprache|Do sistema
+刷新|Refresh|更新|更新|새로 고침|Actualizar|Actualiser|Aktualisieren|Atualizar
+刷新费用与额度|Refresh usage and quota|更新費用與額度|費用と枠を更新|비용 및 한도 새로 고침|Actualizar coste y cuota|Actualiser le coût et le quota|Kosten und Limit aktualisieren|Atualizar custo e cota
+窗口置顶|Always on top|視窗置頂|常に手前に表示|항상 위에 표시|Siempre encima|Toujours au premier plan|Immer im Vordergrund|Sempre no topo
+保持展开|Keep expanded|保持展開|パネルを開いたままにする|펼친 상태 유지|Mantener abierto|Garder ouvert|Offen halten|Manter aberto
+毛玻璃效果|Frosted glass|毛玻璃效果|すりガラス効果|반투명 유리 효과|Cristal esmerilado|Verre dépoli|Milchglaseffekt|Vidro fosco
+任务运行时图标颤动|Animate active apps|執行時顯示圖示動畫|実行中のアイコンを動かす|실행 중 아이콘 흔들기|Animar apps activas|Animer les applis actives|Aktive Symbole animieren|Animar apps em execução
+显示币种|Currency|顯示幣別|表示通貨|표시 통화|Moneda|Devise|Währung|Moeda
+显示美元|Show USD|顯示美元|米ドルで表示|달러로 표시|Mostrar USD|Afficher en USD|In USD anzeigen|Exibir em USD
+显示人民币估算|Show CNY|顯示人民幣估算|人民元で表示|위안화로 표시|Mostrar CNY|Afficher en CNY|In CNY anzeigen|Exibir em CNY
+美元兑人民币|USD to CNY|美元兌人民幣|米ドル→人民元|달러 → 위안|USD a CNY|USD en CNY|USD in CNY|USD para CNY
+手动汇率，最多四位小数，按回车保存|Enter a rate with up to four decimal places. Press Enter to save.|匯率最多四位小數，按 Enter 儲存|小数点以下 4 桁まで入力し Enter で保存|소수점 4자리까지 입력한 후 Enter로 저장|Hasta cuatro decimales. Pulsa Intro para guardar.|Quatre décimales maximum. Entrée pour enregistrer.|Bis zu vier Nachkommastellen. Mit Enter speichern.|Até quatro casas decimais. Pressione Enter para salvar.
+1 美元可兑换的人民币金额|CNY per US dollar|每美元兌換的人民幣金額|1 米ドルあたりの人民元|1달러당 위안|CNY por dólar|CNY par dollar|CNY pro US-Dollar|CNY por dólar
+模型单价|Model rates|模型單價|モデル単価|모델 단가|Tarifas|Tarifs|Modellpreise|Tarifas
+编辑 CSV  ↗|Edit CSV ↗|編輯 CSV ↗|CSV 編集 ↗|CSV 편집 ↗|Editar CSV ↗|Modifier CSV ↗|CSV ändern ↗|Editar CSV ↗
+编辑模型单价|Edit model rates|編輯模型單價|モデル単価を編集|모델 단가 편집|Editar tarifas|Modifier les tarifs|Modellpreise ändern|Editar tarifas
+查询 GPT 额度|Check GPT quota|查詢 GPT 額度|GPT の残り枠を確認|GPT 한도 조회|Consultar cuota de GPT|Consulter le quota GPT|GPT-Limit abrufen|Verificar cota GPT
+通过本机 Codex 查询|Use local Codex to check quota|透過本機 Codex 查詢|ローカルの Codex で確認|로컬 Codex로 조회|Consultar con Codex local|Interroger Codex en local|Über lokales Codex abfragen|Consultar pelo Codex local
+登录 Windows 时启动|Start with Windows|登入 Windows 時啟動|Windows 起動時に実行|Windows 시작 시 실행|Iniciar con Windows|Démarrer avec Windows|Mit Windows starten|Iniciar com o Windows
+退出 Clear Token|Quit Clear Token|結束 Clear Token|Clear Token を終了|Clear Token 종료|Salir de Clear Token|Quitter Clear Token|Clear Token beenden|Sair do Clear Token
+Clear Token 设置|Clear Token settings|Clear Token 設定|Clear Token 設定|Clear Token 설정|Ajustes de Clear Token|Réglages de Clear Token|Clear Token Einstellungen|Ajustes do Clear Token
+Clear Token · 左键展开，右键设置|Clear Token · Click to open, right-click for settings|Clear Token · 左鍵展開，右鍵設定|Clear Token · クリックで開く、右クリックで設定|Clear Token · 클릭하여 열기, 우클릭으로 설정|Clear Token · Clic para abrir, clic derecho para ajustar|Clear Token · Clic pour ouvrir, clic droit pour régler|Clear Token · Klick zum Öffnen, Rechtsklick für Optionen|Clear Token · Clique para abrir, botão direito para ajustes
+设置面板暂时无法打开。|Cannot open settings.|無法開啟設定面板。|設定を開けません。|설정을 열 수 없습니다.|No se pueden abrir los ajustes.|Impossible d’ouvrir les réglages.|Einstellungen nicht verfügbar.|Não foi possível abrir os ajustes.
+无法修改当前用户的启动项。|Cannot change startup settings.|無法變更啟動設定。|起動設定を変更できません。|시작 설정을 변경할 수 없습니다.|No se puede modificar el inicio.|Impossible de modifier le démarrage.|Autostart lässt sich nicht ändern.|Não foi possível alterar a inicialização.
+无法打开单价表，请检查文件权限。|Cannot open rates. Check file permissions.|無法開啟單價表，請檢查檔案權限。|単価表を開けません。ファイル権限を確認してください。|단가 파일 권한을 확인하세요.|No se pueden abrir las tarifas. Revisa los permisos.|Accès aux tarifs impossible. Vérifiez les droits.|Preise nicht lesbar. Dateirechte prüfen.|Não foi possível abrir a tabela. Verifique as permissões.
+请先右键退出正在运行的旧版，再启动 Clear Token。|Quit the running version from its right-click menu, then restart Clear Token.|請先按右鍵結束舊版，再啟動 Clear Token。|起動中のアプリを右クリックで終了し、Clear Token を再起動してください。|기존 앱을 우클릭해 종료한 후 Clear Token을 다시 시작하세요.|Cierra la versión activa con el botón derecho y reinicia Clear Token.|Fermez la version active par clic droit et relancez Clear Token.|Laufende Version per Rechtsklick beenden und Clear Token neu starten.|Feche a versão em execução com o botão direito e reinicie o Clear Token.
+检测到停止按钮|Stop button detected|偵測到停止按鈕|停止ボタンを検出|중지 버튼 감지|Botón de parada detectado|Bouton d’arrêt détecté|Stopptaste erkannt|Botão de parada detectado
+任务运行中|Task running|工作執行中|タスク実行中|작업 실행 중|Tarea en curso|Tâche en cours|Aufgabe läuft|Tarefa em execução
+Claude Code 正在工作|Claude Code is active|Claude Code 執行中|Claude Code 実行中|Claude Code 실행 중|Claude Code en ejecución|Claude Code en cours|Claude Code läuft|Claude Code em execução
+检测到 Codex 工具执行|Codex tool active|偵測到 Codex 工具執行|Codex ツール実行中|Codex 도구 실행 중|Herramienta de Codex activa|Outil Codex actif|Codex-Tool aktiv|Ferramenta Codex ativa
+Codex 会话刚有更新|Recent Codex session activity|Codex 工作階段剛更新|Codex セッション更新あり|Codex 세션 업데이트됨|Actividad reciente en Codex|Activité récente de Codex|Neue Codex-Aktivität|Atividade recente no Codex
+未检测到任务|No task detected|未偵測到工作|タスク未検出|감지된 작업 없음|Sin tareas detectadas|Aucune tâche détectée|Keine Aufgabe erkannt|Nenhuma tarefa detectada
+参考价估算|Estimated using reference rates|參考價估算|参考単価による概算|참고 단가 기준 추정|Estimación según tarifas|Estimation selon les tarifs|Nach Richtpreisen geschätzt|Estimativa com preços de referência
+缺少价格或缓存拆分，仅计 Token|Tokens only (missing price or cache data)|缺少單價或快取明細，僅計 Token|単価またはキャッシュ情報不足でトークンのみ集計|가격 또는 캐시 정보 누락으로 토큰만 집계|Solo tokens (sin precio o datos de caché)|Tokens seuls (tarif ou cache manquant)|Nur Tokens (Preis oder Cache-Daten fehlen)|Só tokens (faltam preço ou dados de cache)
+本月没有可读用量|No usage found this month|本月無可用記錄|今月の使用記録なし|이번 달 기록 없음|Sin registros este mes|Aucun relevé ce mois-ci|Keine Daten in diesem Monat|Sem dados neste mês
+日志文件|Log files|記錄檔|ログファイル|로그 파일|Archivos de registro|Fichiers journaux|Protokolldateien|Arquivos de registro
+读取异常|Read errors|讀取錯誤|読み取りエラー|읽기 오류|Errores de lectura|Erreurs de lecture|Lesefehler|Erros de leitura
+忽略记录|Skipped entries|略過記錄|除外した記録|건너뛴 기록|Registros omitidos|Entrées ignorées|Übersprungen|Registros ignorados
+无效价格|Invalid rates|無效單價|無効な単価|잘못된 가격|Tarifas no válidas|Tarifs incorrects|Ungültige Preise|Tarifas inválidas
+新输入|New input|新輸入|新規入力|새 입력|Entrada nueva|Nouvelle entrée|Neue Eingabe|Nova entrada
+未拆分输入|Unsplit input|未拆分輸入|内訳不明の入力|미분류 입력|Entrada sin desglose|Entrée non ventilée|Ohne Aufteilung|Entrada sem divisão
+输出|Output|輸出|出力|출력|Salida|Sortie|Ausgabe|Saída
+缓存读取|Cache read|快取讀取|キャッシュ読込|캐시 읽기|Lectura de caché|Cache lu|Cache gelesen|Leitura de cache
+写入|Cache write|快取寫入|キャッシュ書込|캐시 쓰기|Escritura en caché|Cache écrit|Cache geschrieben|Gravação em cache
+用量读取失败|Unable to read usage|無法讀取用量|使用量を取得できません|사용량 읽기 실패|No se pudo leer el uso|Lecture impossible|Verbrauch nicht lesbar|Erro ao ler o uso
+请检查 Codex 登录和网络|Check Codex sign-in and network|請檢查 Codex 登入與網路|Codex のログインと通信を確認してください|Codex 로그인 및 네트워크를 확인하세요|Revisa el acceso a Codex y la red|Vérifiez le compte Codex et le réseau|Codex-Anmeldung und Netzwerk prüfen|Verifique o acesso ao Codex e a rede
+未返回 Codex 额度|Codex quota unavailable|未取得 Codex 額度|Codex の枠を取得できません|Codex 한도 조회 불가|Cuota de Codex no disponible|Quota Codex indisponible|Codex-Limit nicht verfügbar|Cota do Codex indisponível
+未返回对应额度|Quota window unavailable|未取得對應額度|指定期間のデータなし|해당 기간 정보 없음|Cuota no disponible para este periodo|Quota indisponible pour cette période|Kein Limit für diesen Zeitraum|Cota indisponível para este período
+未找到已签名的官方 Codex|Signed Codex client not found|找不到已簽署的官方 Codex|署名済みの Codex が見つかりません|서명된 Codex를 찾을 수 없습니다|No se encontró el cliente firmado de Codex|Client Codex signé introuvable|Signierter Codex-Client nicht gefunden|Cliente Codex assinado não encontrado
+未连上本机 Codex，请检查登录状态|Cannot reach Codex. Check sign-in.|無法連線至本機 Codex，請檢查登入狀態|Codex に接続できません。ログインを確認|Codex 연결 실패. 로그인을 확인하세요|Sin conexión con Codex. Revisa tu sesión.|Codex inaccessible. Vérifiez la connexion.|Codex nicht erreichbar. Anmeldung prüfen.|Falha ao conectar ao Codex. Verifique o login.
+查询超时，稍后重试|Request timed out. Try again later.|查詢逾時，請稍後再試|時間切れです。後で再試行してください|요청 시간 초과. 잠시 후 다시 시도하세요|Tiempo agotado. Inténtalo más tarde.|Délai dépassé. Réessayez plus tard.|Zeitüberschreitung. Später erneut versuchen.|Tempo esgotado. Tente mais tarde.
+切换币种|Switch currency|切換幣別|通貨を切り替え|통화 전환|Cambiar moneda|Changer de devise|Währung wechseln|Trocar moeda
+本地快照可能延迟|Local snapshot, may be delayed|本機快照可能延遲|保存値には遅延があります|저장된 값은 지연될 수 있습니다|Captura local con posible retraso|Instantané local, délai possible|Lokaler Wert, evtl. verzögert|Registro local sujeito a atraso
