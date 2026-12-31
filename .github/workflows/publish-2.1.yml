@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   publish:
-    if: github.repository == 'Murphy56888/ClearToken' && github.event.before == '3b4146e6e54c01882e027a114cfc84f9b86e404a'
+    if: github.repository == 'Murphy56888/ClearToken' && github.event.before == '74c69f2c2cdb78f3b2035ac54893f14901189716'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -20,9 +20,10 @@ jobs:
           SOURCE: 3b4146e6e54c01882e027a114cfc84f9b86e404a
         run: |
           set -euo pipefail
-          for f in ClearToken-2.1.exe SHA256SUMS; do
-            gh api -H 'Accept: application/vnd.github.raw+json' "repos/$REPO/contents/downloads/$f?ref=$SOURCE" > "$f"
-          done
+          git init --quiet source
+          git -C source fetch --quiet --depth=1 "https://github.com/$REPO.git" "$SOURCE"
+          git -C source show "$SOURCE:downloads/ClearToken-2.1.exe" > ClearToken-2.1.exe
+          git -C source show "$SOURCE:downloads/SHA256SUMS" > SHA256SUMS
           echo '94d1077d800fdba8904a894a30dac4a3c07b58bc7998d88d0f3ba54cd36cbb34  ClearToken-2.1.exe' | sha256sum --check -
           sha256sum --check SHA256SUMS
           cat > notes.md <<'NOTES'
