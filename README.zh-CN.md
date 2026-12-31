@@ -1,8 +1,8 @@
-# Clear Token 2.1
+# Clear Token · Windows 桌面 AI 用量监控工具
 
-Windows 桌面上的 AI 用量小窗。看一眼今天花了多少、哪些任务还在跑、Codex 还剩多少额度。无需安装 CC Switch。
+在一个悬浮小窗中查看 **Claude Code、OpenAI Codex 和 WorkBuddy** 的 Token 消耗、费用估算和任务状态。支持查看 Codex 的 5 小时和每周剩余额度，无需安装 CC Switch。
 
-[Windows x64 免安装版](https://github.com/Murphy56888/ClearToken/raw/refs/heads/main/downloads/ClearToken-2.1.exe) · [SHA-256](downloads/SHA256SUMS) · [English](README.md) · [MIT](LICENSE)
+[Windows x64 免安装版](https://github.com/Murphy56888/ClearToken/releases/download/v2.1/ClearToken-2.1.exe) · [SHA-256](https://github.com/Murphy56888/ClearToken/releases/download/v2.1/SHA256SUMS) · [版本说明](https://github.com/Murphy56888/ClearToken/releases/tag/v2.1) · [English](README.md) · [MIT](LICENSE)
 
 ![任务运行状态演示](docs/activity.gif)
 

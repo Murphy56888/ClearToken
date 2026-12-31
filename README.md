@@ -1,8 +1,8 @@
-# Clear Token
+# Clear Token · AI token tracker for Windows
 
-**A floating AI usage monitor for Windows.** Track tokens, estimated costs and active tasks across **WorkBuddy, Claude Code and Codex**. Keep the five-hour and weekly Codex limits in view while you work.
+A lightweight Windows desktop widget for **Claude Code, OpenAI Codex and WorkBuddy**. Track token usage, estimated costs and active tasks at a glance. See how much of your five-hour and weekly Codex quota remains without leaving your desktop.
 
-[Download v2.1 for Windows x64](https://github.com/Murphy56888/ClearToken/raw/refs/heads/main/downloads/ClearToken-2.1.exe) · [Verify SHA-256](downloads/SHA256SUMS) · [简体中文](README.zh-CN.md) · [MIT license](LICENSE)
+[Download v2.1 for Windows x64](https://github.com/Murphy56888/ClearToken/releases/download/v2.1/ClearToken-2.1.exe) · [Verify SHA-256](https://github.com/Murphy56888/ClearToken/releases/download/v2.1/SHA256SUMS) · [Release notes](https://github.com/Murphy56888/ClearToken/releases/tag/v2.1) · [简体中文](README.zh-CN.md) · [MIT license](LICENSE)
 
 ![Compact widget showing simulated activity for each supported app](docs/activity.gif)
 
